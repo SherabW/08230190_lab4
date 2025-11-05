@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me - Sherab Wangdi</title>
+<link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        <img src="{% static 'images/National_flag.png' %}" alt="Bhutan Flag">
+        <span class="site-title">swJourney</span>
+    </div>
+    <div class="menu-box">
+        <ul>
+            <li><a href="{% url 'index' %}">Home</a></li>
+            <li><a href="{% url 'about' %}" class="active">AboutMe</a></li>
+        </ul>
+    </div>
+    <div class="hamburger" onclick="toggleHamburger(this)">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<!-- About Section -->
+<main>
+<section class="about-container show">
+    <div class="about-text">
+        <h1>About Me</h1>
+        <p>Hello! I am Sherab Wangdi from Zangthi, Tshothang under Samdrup Jongkhar Dzongkhag, Bhutan. Growing up in a remote village taught me the value of tradition, hard work, and helping others. Learning ICT was challenging at first, but over time I changed my mindset. Now, I am passionate about technology and enjoy exploring programming, databases, and problem-solving.</p>
+        <p>In my free time, I like reading, praying, watching movies, listening to music, doing assignments, and learning new skills online. I also enjoy spending time outdoors, whether it’s walking in nature or playing sports with friends.</p>
+        <p>My aspiration is to become an ICT teacher who can inspire students to embrace technology while applying it practically in their communities. I aim to foster curiosity, encourage problem-solving, and guide students in combining modern technology with traditional values to create meaningful solutions.</p>
+        <a href="{% url 'index' %}" class="btn">Back to Journey</a>
+    </div>
+    <div class="about-img">
+        <img src="{% static 'images/sherab.jpg' %}" alt="Sherab Wangdi">
+    </div>
+</section>
+</main>
+
+<footer>
+    &copy; 2025 Sherab Wangdi | Learning, Creating, Evolving
+</footer>
+
+<script>
+function toggleHamburger(hamburger){
+    hamburger.classList.toggle('active');
+    document.querySelector('.menu-box').classList.toggle('show');
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Learning Journey - Sherab Wangdi</title>
+<link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        <img src="{% static 'images/National_flag.png' %}" alt="Bhutan Flag">
+        <span class="site-title">swJourney</span>
+    </div>
+    <div class="menu-box">
+        <ul>
+            <li><a href="{% url 'index' %}" class="active">Home</a></li>
+            <li><a href="{% url 'about' %}">AboutMe</a></li>
+        </ul>
+    </div>
+    <div class="hamburger" onclick="toggleHamburger(this)">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Welcome to My Learning Journey</h1>
+        <p>
+            Everyone learns in their own way, and my journey in web development has been built step by step through curiosity, 
+           trial, and improvement. One of the biggest turning points in my learning was understanding the Model–View–Template (MVT) structure in Django. 
+           At first, it felt like a confusing three-headed creature, but once things clicked, it changed how I build websites.
+           I learned that the Model stores the data, the View handles the logic, and the Template displays the final output to the user. 
+           This structure taught me to keep my code organized instead of dumping everything into one file like a rookie.
+            As I practiced, I stopped copying code blindly and started understanding why each part exists. This shift turned my coding from guesswork into real skill.
+        </p>
+        </p>
+        <a href="{% url 'about' %}" class="btn">About Me</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    &copy; 2025 Sherab Wangdi | Learning, Creating, Evolving
+</footer>
+
+<script>
+function toggleHamburger(hamburger){
+    hamburger.classList.toggle('active');
+    document.querySelector('.menu-box').classList.toggle('show');
+}
+</script>
+
+</body>
+</html>
